@@ -22,5 +22,6 @@ El microcontrolador que se va a utilizar es el PIC16F1936, se trata de un microc
 * Modulo mTouch (Sensor capacitivo) 
 ### Pinout 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Pinout_Mesa%20de%20trabajo%201.png)
-
+### DataSheet
+Descarga DataSheet:[PIC16F1936](http://ww1.microchip.com/downloads/en/DeviceDoc/41364E.pdf)
 
