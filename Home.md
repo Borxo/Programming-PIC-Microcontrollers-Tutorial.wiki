@@ -3,9 +3,14 @@ Mini tutoriales para aprender a diseñar circuitos electrónicos incorporando el
 
 Para esta serie de tutoriales se utilizará el PIC16F1936, pero cualquier código se puede implementar para otro microcontrolador de la familia PIC, haciendo unas ligeras modificaciones en el código. 
 ## Herramientas utilizadas 
+### Software
 Programación:  [MPLAB X](https://www.microchip.com/mplab/mplab-x-ide) (con el plugin [XC8](https://www.microchip.com/mplab/compilers)). 
 
 Simulación de circuitos: [Proteus 8.7](https://www.labcenter.com/)
+### Hardware
+Microcontrolador: PIC16F1936
+
+Programación y depuración: PICKiT3
 
 ## Autor 
 Borja García (Borxo García)
