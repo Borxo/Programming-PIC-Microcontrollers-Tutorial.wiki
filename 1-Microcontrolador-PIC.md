@@ -3,7 +3,7 @@ Los microcontroladores PIC desarrollados por la empresa Microchip Technology, su
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Microchip%20logo_Mesa%20de%20trabajo%201.png) 
 
 ## Familias 
-Existen distintas subfamilias de los microcontroladores PIC los cuales dependen de la palabra de programa que tengan se pueden diferencias en gama Baja, Media y Alta, siendo 12 bits, 14 bits y 16 bits receptivamente. 
+Existen distintas subfamilias de los microcontroladores PIC los cuales dependen de la palabra de programa que tengan se pueden diferenciar en gama Baja, Media y Alta, siendo 12 bits, 14 bits y 16 bits receptivamente. 
 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/tabla.jpg)
 
