@@ -20,6 +20,8 @@ También llamados los Bit de configuración, estos bits permiten el configurar l
 
 Cuando se programe se deben incluir al inicio del programa y el compilador se encargará de configurar el microcontrolador según estos bits. 
 
+### Configuración 1º Palabras
+
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/palabra_configuracion_Mesa%20de%20trabajo%201_Mesa%20de%20trabajo%201.png)
 
 #### Config FOSC
