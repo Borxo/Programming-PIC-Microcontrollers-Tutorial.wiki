@@ -36,7 +36,7 @@ Cuando se programe se deben incluir al inicio del programa y el compilador se en
 #### Config MCLRE
 **Configuración del PIC MCLR:** Activando esta opción hace que el Pin MCLR funcione como un master Reset, en el caso de que se desactive el Pin funcionara como un Pin E/S de propósito general y el MCLR se conectara internamente a VCC, activando así el PIC. 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/MCLRE_Tabla.png)
-
+> Si  la palabra de configuración LVP esta activado ignorara la configuración de este bit. 
 #### Config CP
 **Activación del código de la memoria flash:** Se trata de un mecanismo que solo permite la lectura del código cuando se está ejecutando el PIC, pero no permite extraer el código del PIC. 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/CP_Tabla.png)
