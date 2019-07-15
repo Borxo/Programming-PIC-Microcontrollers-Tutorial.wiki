@@ -90,7 +90,8 @@ Reset por bajada de alimentación. Se trata de una configuración de protección
 **Método de programación a bajo Voltaje:** Se trata de un método que permite programar el PIC con la tensión del dispositivo. No se suele utilizar
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/LVP_Tabla.png)
 
-
+#### Config VCAPEN <1:0> y DEBUG
+Los bits VCAPEN<1:0> y DEBUG. Se han omitido, ya que no tiene funcionalidad en el PIC16F1936, por otro lado, los bit que están “vacíos” son bits reservados por el sistema y no se pueden ni leer y escribir. 
 
 
 
