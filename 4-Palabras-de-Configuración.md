@@ -62,7 +62,7 @@ Reset por bajada de alimentación. Se trata de una configuración de protección
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/PLLEN_Tabla.png)
 
 #### Config STVREN
-**Habilitación del reinicio por desbordamiento o subdesbordamiento de la Pila:** Cuando software genere una redirección de la solicitud del almacenamiento de la pila, ya que toda la pila se encuentra completa o se llama a un elemento de la memoria que no existe, el microcontrolador puede reescribir en lugares donde no debe y dar errores en la ejecución. Cuando esta opción está habilitada y detecta el desbordamiento o subdesbordamiento de la pila procede hacer un reinicio del microcontrolador. 
+**Habilitación del reinicio por desbordamiento o subdesbordamiento de la Pila:** Cuando software genere una redirección de la solicitud del almacenamiento de la pila, ya que  la pila a sobreescrito la información, por desbordamiento o se llama a un elemento de la pila que no existe,sufriendo el subdesbordamiento. Cuando esta opción está habilitada y detecta el desbordamiento o subdesbordamiento de la pila procede hacer un reinicio del microcontrolador. 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/STVREN_Tabla.png)
 
 #### Config BORV
