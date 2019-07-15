@@ -68,8 +68,8 @@ Reset por bajada de alimentación. Se trata de una configuración de protección
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/FCMEN_Tabla.png)
 
 ### Configuración 2º Palabras
-
-
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/2_1_Palabra_Tabla.png)
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/2_2_Palabra_Tabla.png)
 #### Config WRT
 **Habilitación de protección de escritura de la memoria flash.**
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/WRT_Tablas.png)
