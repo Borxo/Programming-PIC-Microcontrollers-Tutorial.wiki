@@ -2,7 +2,7 @@
 La programación de los microcontroladores PIC se basa en la configuración de los distintos registros de los que dispone. Todos los registros del PIC son de 8 bits y cada bit  del registro cumple una función específica, que se debe configurar para que el microcontrolador realice la tarea que se quiere llevar acabo. 
 
 Cada registro se configura poniendo a “0” o “1” los bit del registro que se quiere configurar. Estos registro tienen un ámbito global, es decir, no configuran un apartado único del microcontrolador.
-
+> Los siguientes registros pueden variar los bit’s dependiendo de PIC que se este utilizando. 
 ## Registros
 ### Registro Status
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Registro_Status_Tabla.png)
