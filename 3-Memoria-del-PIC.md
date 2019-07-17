@@ -13,8 +13,7 @@ La memoria mas compleja e importante de los microcontroladores PIC, es donde se 
 ### Registros de funciones especiales (SFR)
 Se tratan de registros ya determinados de fabrica y no pueden modificarse en cuanto a su posición de memoria o tamaño, ya que estos registros están interconectados con los distintos bloques del PIC como son los periféricos. En muchos casos el usuario podrá leer o escribir el valor de los bit de los distintos registros, esto se realizara de una manera simple, ya que tanto los registros como los bit del registro cuenta con un nombre para distinguirles. 
 
-### 
-Registros de propósito general 
+### Registros de propósito general 
 Se utilizan para almacenar los valores de las variables y resultados que se han generado en la ejecución del programa. 
 
 > Esta memoria es volátil, por lo que cuando se desactiva la fuente de alimentación se borra toda su configuración, por lo que debe ser configurada cada vez que se inicia el programa.
