@@ -7,9 +7,9 @@ Se trata de una memoria de tipo FLASH, las cuales se escriben de manera eléctri
 ## Memoria EEPROM
 Permite al usuario y al microcontrolador guardar datos en ella, se trata también de una memoria no volátil por lo que cuando se desactiva la fuente de alimentación sigue toda esa información almacenada en el microcontrolador.
 ## Memoria RAM 
-
 La memoria mas compleja e importante de los microcontroladores PIC, es donde se encuentran los registros de configuración del PIC, los cuales se dividen en dos bloques los registros de funciones especiales y los registros de propósito general.
 
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/esquema%20memoria_Mesa%20de%20trabajo%201.png)
 ### Registros de funciones especiales (SFR)
 Se tratan de registros ya determinados de fabrica y no pueden modificarse en cuanto a su posición de memoria o tamaño, ya que estos registros están interconectados con los distintos bloques del PIC como son los periféricos. En muchos casos el usuario podrá leer o escribir el valor de los bit de los distintos registros, esto se realizara de una manera simple, ya que tanto los registros como los bit del registro cuenta con un nombre para distinguirles. 
 
@@ -33,7 +33,9 @@ Otro error que puede aparecer cuando se trabaja con la pila, es que la CPU no ha
 
 ### Acceso a la pila 
 El acceso a la pila se realiza por medio de los registro STKTPR y registro TOS, el registro STKTPR es de lectura y escritura y almacena el valor en el que se esta apuntando a la pila, en cuanto al registro TOS también es de lectura y escritura, se trata de un registro de 15 bits dividido en dos de 8, TOSH para la parte alta y TOSL para la parte baja, se almacena la posición mas alta que este ocupada de la pila, en definitiva sirven para la gestión de la pila. 
-En el registro PCON, contiene los bit’s  STKVF y STKUNF, que se tratan de los flag por desbordamiento o subdesbordamiento respectivamente, es decir, estos bit cuando ocurre un desbordamiento o subdesbordamiento en la pila pasa el valor bit a “1”.
+En el registro PCON, contiene los bit’s  STKOVF y STKUNF, que se tratan de los flag por desbordamiento o subdesbordamiento respectivamente, es decir, estos bit cuando ocurre un desbordamiento o subdesbordamiento en la pila pasa el valor bit a “1”.
+
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Registro_PCON.png)
 
 Por medio de estos bits el sistema de organización de la pila va colocando los datos y también puede servir al usuario si se ha producido un desbordamiento o subdesbordamiento, pero no evitan que pase por lo que el microcontrolador se quedaría colgado.
 
