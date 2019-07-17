@@ -9,5 +9,4 @@ Se encuentra fuera del microcontrador y se conecta a los pines OSC1 y OSC2 y pue
 * **Cristales de cuarzo (Los más usados)**
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Cristal%20de%20cuarzo_Mesa%20de%20trabajo%201.png)
 El más utilizado es el cristal de cuarzo ya que se consigue una señal de reloj buena, habitualmente tiene una limitación de 20 Mhz, en el caso del PIC15F1936 se podrán conectar hasta un cristal de 32Mhz. Su forma de conexión es muy simple ya que se puede conectar directamente a los pines OSC1 y OSC2, sin más conexiones, aunque microchip si recomienda el colocar dos condensadores en los externos del cristal de cuarzo para eliminar el ruido que pueda aparecer. 
-![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Prueba_2_Mesa%20de%20trabajo%201.png)
 
