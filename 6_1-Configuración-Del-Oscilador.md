@@ -18,7 +18,7 @@ Es el registro principal del módulo del oscilador, con él se configura el osci
 * **0** -Deshabilitado el PLL.
 
 **IRCF <3:0>  (Bit Selección de la frecuencia del oscilador interno)** 
-
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/IRCF_Tabla.png)
 
 **SCS<1:0> (Bit Selección de Reloj)**
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/SCS_Tabla.png)
