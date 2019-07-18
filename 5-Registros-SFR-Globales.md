@@ -50,6 +50,13 @@ Cada registro se configura poniendo a “0” o “1” los bit del registro que
 
 **PS<2:0> (Bits Selección del valor del prescaler)**
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Prescaler_Timer0_Tabla.png)
-
-
+## Configuración de los registros en  XC8
+Como se ha explicado en apartado anteriores para configurar el microcontrolador para que cumpla la función que el usuario desea, hay que configurar los registros SFR a través de sus bits, para ello se pueden programar de distintas maneras: En formato decimal, Hexadecimal o binario.
+~~~~C
+//Configuración de prescaler del Timer1 a 256.
+OPTION_REG= 0b00000111; // Formato Binario
+OPTION_REG= 0x07;       // Formato Hexadecimal
+OPTION_REG=7;           // Formato Decimal
+~~~~
+Hay que saber muy bien que formato se va a escoger, para realizar un código mucho mas legible y claro. 
 
