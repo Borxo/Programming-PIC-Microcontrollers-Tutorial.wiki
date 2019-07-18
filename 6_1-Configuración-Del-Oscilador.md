@@ -85,6 +85,24 @@ EL registro OSCTUNE puede alterar la frecuencia de los osciladores internos HFIN
 
  **011111** = Frecuencia Máxima (+12%)
 
+## Configuración del Oscilador en XC8
+Como se ha visto en apartados anteriores, al tratarse de un registro SFR, se puede programar de distintas formas: Binario, Hexadecimal o decimal. Siempre recordando que el programador debe optar por la opción donde el código quede mas legible y claro. 
+~~~~C
+//Configuración del Oscilador Interno 4Mhz (1us por ciclo de reloj)
+
+//Palabra de configuración 
+#pragma config FOSC = INTOSC   //Selecciona el Oscilador Interno. 
+
+//Registros modulo Oscilador
+OSCCON=0b01101000;  //Formato Binario.
+OSCCON=0x68;        //Formato Hexadecimal.
+OSCCON=104;         //Formato Decimal.
+IRCF3=1;IRCF2=1;IRCF1=0;IRCF0=1; //Formato Nombrando los los bit's. 
+~~~~
+Cuando se programa en XC8 al comienzo del código hay que incluir a la frecuencia a la que va funcionar el microcontrolador, esto es obligatorio para que evitar errores cuando se ejecute el programa
+~~~~C
+#define _XTAL_FREQ 4000000 //Frecuencia de 4Mhz
+~~~~
 
 
 
