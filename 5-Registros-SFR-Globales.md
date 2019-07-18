@@ -62,5 +62,6 @@ Otra forma que permite el XC8 a la hora de programar es utilizar el nombre de lo
 ~~~~C
 //Configuración de prescaler del Timer1 a 256. 
 PS2=0;PS1=0;PS0=0;      // Formato nombrando solo los bit necesarios. 
+~~~~
 Hay que saber muy bien que formato se va a escoger, para realizar un código mucho mas legible y claro. 
 
