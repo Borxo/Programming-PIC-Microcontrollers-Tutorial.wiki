@@ -63,19 +63,28 @@ Cuando se quiere realizar un cambio del oscilador, microchip recomienda ver el e
 EL registro OSCTUNE puede alterar la frecuencia de los osciladores internos HFINTOSC y MFINTOSC, entre +/- 0% a +/-12%, se realiza por medio de 6 Bits. 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Registro_OSCTUNE.png)
 
-TUN<4:0> 
- 100000 = Frecuencia mínima (-12%)
- 011110 
-    ·
-    ·
-    ·
- 000001
- 000000 = Frecuencia del oscilador 
- 111111
-    ·
-    ·
-    ·
- 011111 = Frecuencia Máxima (+12%)
+**TUN<4:0>**
+
+ **100000** = Frecuencia mínima (-12%)
+
+ **011110** 
+
+ *
+ *
+ *
+
+ **000001**
+
+ **000000** = Frecuencia del oscilador 
+
+ **111111**
+
+ *
+ *
+ *
+
+ **011111** = Frecuencia Máxima (+12%)
+
 
 
 
