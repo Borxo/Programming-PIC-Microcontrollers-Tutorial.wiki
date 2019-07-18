@@ -25,6 +25,7 @@ HFINTOSC, se trata de un oscilador de alta frecuencia y esta calibrado de fábri
 LFINTOSC, es otro oscilador, pero de baja frecuencia y este no está calibrado de fábrica, por lo que debe ser ajustado en muchos casos por el usuario a través del registro de la configuración del oscilador, que es explicaran más adelante. 
 
 En los PIC más avanzados y como es el caso del PIC16F1936, cuenta con un oscilador interno más, denominado MFINTOSC, que se trata de una oscilador para frecuencias medias y viene ajustado de fábrica. Lo que permite trabajar a frecuencias relativamente bajas de una manera sencilla.
+
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Esquema%20oscilador_Interno_Mesa%20de%20trabajo%201_Mesa%20de%20trabajo%201.png)
 
 ### Reloj de Instrucciones
