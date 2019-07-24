@@ -28,7 +28,7 @@ Cada registro se configura poniendo a “0” o “1” los bit del registro que
 
 ### Registro Option_REG
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Registro_Option_Reg_Tabla.png)
-**WPUEN (Bit Habilitación de las resistencias de Pull-Up del puerto B) **
+**WPUEN (Bit Habilitación de las resistencias de Pull-Up del puerto B)**
 * **1** -Deshabilitadas las resistencias Pull-Up.
 * **0** -Habilitación de las resistencias de Pull-Up, según la configuración del registro WPUB. 
 
