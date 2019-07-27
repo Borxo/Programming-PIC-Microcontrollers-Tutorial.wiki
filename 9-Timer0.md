@@ -39,7 +39,7 @@ En el registro OPTION_REG se encuentran los bit’s necesarios para la configura
 ## Modos 
 ### Modo contador 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Esquema%20Timer0_contador_Mesa%20de%20trabajo%201.png)
-### Explicación 
+#### Explicación 
 El Timer0 puede funcionar como contador, utilizando la entrada T0CKI, donde se introduce una señal de reloj y cuando llega un flanco de subida o de bajada, incrementa el Timer0. 
 
 Para ello se debe configurar en el registro OPTION_REG el TMR0CS a 1, se configura si se desea incluir prescaler o no al contador, aunque en el esquema anterior no está señalado, en este modo tambien se puede utilizar el prescaler. Para la configuración del prescaler se utiliza el bit PSA, si se pone a 0 el prescaler esta desactivado y si se pone a cero recoge el prescaler configurado con los bit’s PS. 
