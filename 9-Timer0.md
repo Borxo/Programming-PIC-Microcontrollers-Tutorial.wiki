@@ -36,6 +36,10 @@ En el registro OPTION_REG se encuentran los bit’s necesarios para la configura
 
 **PS<2:0> (Bits Selección del valor del prescaler)**
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Prescaler_Timer0_Tabla.png)
+## Cálculo del Timer0 
+En muchos casos será necesario saber el tiempo que va a tardar en desbordarse el Timer0, para ello se debe utiliza una sencilla formula:
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Formula_Timer0_Mesa%20de%20trabajo%201.png)
+
 ## Modos 
 ### Modo contador 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Esquema%20Timer0_contador_Mesa%20de%20trabajo%201.png)
