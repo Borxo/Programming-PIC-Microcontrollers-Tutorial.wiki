@@ -41,6 +41,7 @@ En muchos casos será necesario saber el tiempo que va a tardar en desbordarse e
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Formula_Timer0_Mesa%20de%20trabajo%201.png)
 El tiempo se obtiene multiplicando el reloj de instrucciones por el prescaler asignado y todo ello multiplicado por la diferencia entre el valor total el Timer0 y el Valor con el que se inicia el Timer0. 
 > Hay que recordar que el reloj de instrucciones es dividiendo la frecuencia del oscilador que se utilice por 4. 
+
 Cuando se utiliza el Timer0 en modo contador, el calculo se puede realizar de la misma manera, pero cambiando el valor del reloj de instrucciones por el valor de la señal de reloj externa. Ha esta señal, no se divide por 4, ya que es totalmente ajena al reloj de instrucciones. 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Formula_Timer0_1_Mesa%20de%20trabajo%201.png)
 
