@@ -36,6 +36,7 @@ En el registro OPTION_REG se encuentran los bit’s necesarios para la configura
 
 **PS<2:0> (Bits Selección del valor del prescaler)**
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Prescaler_Timer0_Tabla.png)
+> ¡IMPORTANTE!. Se debe configurar el bit T0XCS del registro CPSCON0 a 1, cuando se utiliza en MODO CONTADOR.
 ## Cálculo del Timer0 
 En muchos casos será necesario saber el tiempo que va a tardar en desbordarse el Timer0, para ello se debe utiliza una sencilla formula:
 
