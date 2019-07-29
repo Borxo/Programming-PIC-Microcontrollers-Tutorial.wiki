@@ -65,6 +65,7 @@ El registro TMR0, es la parte fundamental del Timer0, es donde se incrementa y a
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Esquema%20Timer0_Temporizador_Mesa%20de%20trabajo%201.png)
 #### Explicación 
 El Timer0 se puede configurar como temporizador, haciendo que incremente su valor a cada ciclo del reloj de instrucciones, para ello se configura el bit TM0CS en el registro OPTION_REG a 0 y al igual que en el modo anterior se puede utilizar prescaler o no el cual se asigna con el bit PSA. 
+
 Despues pasa por el  bloque Sync 2TCY, del mismo modo que en apartado anterior, crea un retardo de 2 ciclos de instrucción y por ultimo incrementa el registro TMR0. 
 
 Al igual que el caso del modo temporizador cuando el registro TMR0 llega a 255, el registro vuelve a 0 y hace saltar el flag por desbordamiento. 
