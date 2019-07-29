@@ -9,7 +9,7 @@ El circuito mas simple que se puede realizar con un microcontrolador PIC, es con
 * Led verde. 
 ### Explicación del circuito
 Se conectará el led al Pin “RB2” por medio de la resistencia de 330 Ohm.  Como se ha explicado anteriormente, cuando el pin este a nivel alto, el led deberá estar encendido por lo que se conectará la patilla del ánodo a la resistencia y la del cátodo se llevará a GND. 
-## Codigo
+## Código
 ~~~~C
 /*
  * Programa: Hola Mundo. 
