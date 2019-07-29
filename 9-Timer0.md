@@ -43,8 +43,7 @@ El tiempo se obtiene multiplicando el reloj de instrucciones por el prescaler as
 > Hay que recordar que el reloj de instrucciones es dividiendo la frecuencia del oscilador que se utilice por 4. 
 
 Cuando se utiliza el Timer0 en modo contador, el calculo se puede realizar de la misma manera, pero cambiando el valor del reloj de instrucciones por el valor de la señal de reloj externa. Ha esta señal, no se divide por 4, ya que es totalmente ajena al reloj de instrucciones. 
-![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Formula_Timer0_1_Mesa%20de%20trabajo%201.png)
-
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Formula_Timer0_1_Mesa%20de%20trabajo%201_Mesa%20de%20trabajo%201.png)
 ## Modos 
 ### Modo contador 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Esquema%20Timer0_contador_Mesa%20de%20trabajo%201.png)
