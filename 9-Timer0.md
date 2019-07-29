@@ -101,7 +101,7 @@ Al igual que el caso del modo temporizador cuando el registro TMR0 llega a 255, 
 #pragma config LVP = OFF        
 
 //Velocidad del oscilador interno//
-#define _XTAL_FREQ 4000000
+#define _XTAL_FREQ 1000000
 
 //Librerias//
 #include <xc.h>
