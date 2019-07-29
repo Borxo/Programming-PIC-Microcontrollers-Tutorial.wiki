@@ -55,13 +55,13 @@ El Timer0 puede funcionar como contador, utilizando la entrada T0CKI, donde se i
 
 Para ello se debe configurar en el registro OPTION_REG el TMR0CS a 1, se configura si se desea incluir prescaler o no al contador, aunque en el esquema anterior no está señalado, en este modo tambien se puede utilizar el prescaler. Para la configuración del prescaler se utiliza el bit PSA, si se pone a 0 el prescaler esta desactivado y si se pone a cero recoge el prescaler configurado con los bit’s PS. 
 
-El siguiente bloque Sync 2TCY, sirve para sincronizar el reloj externo con el interno, este puede estar sincronizado con 2 o 4 ciclos de reloj de instrucciones. Este bloque es necesario, ya que no se puede introducir una frecuencia superior a la del reloj de instrucciones, si fuera así los datos recogidos por el Timer0 serian erróneos.  
+El siguiente bloque Sync 2TCY, sirve para sincronizar el reloj externo con el interno,es decir se crea un delay de 2 ciclos de instrucciones. 
 
 El registro TMR0, es la parte fundamental del Timer0, es donde se incrementa y almacena la cuenta que lleva, al ser de 8 bits cuando llega a la cuenta de 255, vuelve a 0 y salta el flag  TMR0IF. Este flag permite saber cuando se ha desbordado el Timer0 o activar interrupciones que se explicaran en próximos apartados. 
 
-### Modo Contador 
+### Modo Temporizador 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Esquema%20Timer0_Temporizador_Mesa%20de%20trabajo%201.png)
 #### Explicación 
-El Timer0 se puede configurar como temporizador, haciendo que incremente su valor a cada ciclo del reloj de instrucciones, para ello se configura el bit TM0CS en el registro OPTION_REG a 0 y al igual que en el modo anterior se puede utilizar prescaler o no el cual se asigna con el bit PSA. En este caso el bloque Sync 2TCY, no cumple ningún propósito ya que la señal que se esta comparando es la misma por lo que deja pasar la señal, hasta llegar a registro TMR0. 
+El Timer0 se puede configurar como temporizador, haciendo que incremente su valor a cada ciclo del reloj de instrucciones, para ello se configura el bit TM0CS en el registro OPTION_REG a 0 y al igual que en el modo anterior se puede utilizar prescaler o no el cual se asigna con el bit PSA. Despues pasa por el  bloque Sync 2TCY, al igual que en el anterior modo  crea un retardo de 2 ciclos de instrucción y por ultimo incrementa el registro TMR0. 
 
 Al igual que el caso del modo temporizador cuando el registro TMR0 llega a 255, el registro vuelve a 0 y hace saltar el flag por desbordamiento. 
