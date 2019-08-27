@@ -41,7 +41,7 @@ En el registro OPTION_REG se encuentran los bit’s necesarios para la configura
 En muchos casos será necesario saber el tiempo que va a tardar en desbordarse el Timer0, para ello se debe utiliza una sencilla formula:
 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Formula_Timer0_Temporizador_Mesa%20de%20trabajo%201.png)
-
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Formula_Timer0_Contador_Mesa%20de%20trabajo%201.png)
 El tiempo del Timer0 se obtiene multiplicando el prescaler por la diferencia entre el valor máximo del TMR0 y el valor inicial del contador y se suma el delay 2 dos ciclos de trabajo, este resultado se suma por el reloj de instrucciones.  
 > Hay que recordar que el reloj de instrucciones es dividiendo la frecuencia del oscilador que se utilice por 4. 
 
