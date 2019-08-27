@@ -1,5 +1,5 @@
 ## Modo Contador (Timer0)
-
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Esquema%20Timer0_Contador.png)
 Se va a realizar un circuito sencillo donde se utilizara el Timer0 como contador, se va introducir una señal de reloj de 50 Hz por el Pin RA4 que tiene la función T0CKL, a cada flanco de subida que entre por este pin incrementara uno al valor del Timer0. Cuando se desborde el Timer0 hará que conmute un led que esta conectado al pin RC2. El led conmutara ha una velocidad de 8 Hz, es decir, que se apagara o encendera cada 250 ms. 
 ## Circuito 
 ### Esquema
