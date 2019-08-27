@@ -52,7 +52,7 @@ Cuando se utiliza el Timer0 en modo contador, el calculo se puede realizar de la
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Formula_Timer0_Contador_Mesa%20de%20trabajo%201.png)
 ## Modos 
 ### Modo Contador 
-![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Esquema%20Timer0_contador_Mesa%20de%20trabajo%201.png)
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Esquema%20Timer0_Contador.png)
 #### Explicación 
 El Timer0 puede funcionar como contador, utilizando la entrada T0CKI, donde se introduce una señal de reloj y cuando llega un flanco de subida o de bajada, incrementa el Timer0. 
 
@@ -63,7 +63,7 @@ El siguiente bloque Sync 2TCY, sirve para sincronizar el reloj externo con el in
 El registro TMR0, es la parte fundamental del Timer0, es donde se incrementa y almacena la cuenta que lleva, al ser de 8 bits cuando llega a la cuenta de 255, vuelve a 0 y salta el flag  TMR0IF. Este flag permite saber cuando se ha desbordado el Timer0 o activar interrupciones que se explicaran en próximos apartados.
  
 ### Modo Temporizador 
-![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Esquema%20Timer0_Temporizador_Mesa%20de%20trabajo%201.png)
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Esquema%20Timer0_Temporizador.png)
 #### Explicación 
 El Timer0 se puede configurar como temporizador, haciendo que incremente su valor a cada ciclo del reloj de instrucciones, para ello se configura el bit TM0CS en el registro OPTION_REG a 0 y al igual que en el modo anterior se puede utilizar prescaler o no el cual se asigna con el bit PSA. 
 
