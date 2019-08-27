@@ -4,7 +4,7 @@ Se trata del temporizador/contador, más sencillo que tienen los microcontrolado
 ### Características Timer0 
 Temporizador/contador de 8 bits (255).
 * Prescaler de 8bit independiente (PIC16f1936), en algunos PIC es compartido con Watch Dog.
-* Fuente de reloj interna o externa programable. 
+* Fuente de reloj interna o externa programable.   
 * Selección de flanco de reloj externo programable. 
 * Salta la interrupción por desbordamiento del Timer0. 
 * Se puede usar como reloj del Timer1.
