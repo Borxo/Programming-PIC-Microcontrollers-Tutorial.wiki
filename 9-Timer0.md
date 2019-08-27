@@ -53,7 +53,6 @@ Cuando se utiliza el Timer0 en modo contador, el calculo se puede realizar de la
 ## Modos 
 ### Modo Contador 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Esquema%20Timer0_contador_Mesa%20de%20trabajo%201.png)
-![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Esquema%20Timer0_Contador_Prueba_Mesa%20de%20trabajo%201.png)
 #### Explicación 
 El Timer0 puede funcionar como contador, utilizando la entrada T0CKI, donde se introduce una señal de reloj y cuando llega un flanco de subida o de bajada, incrementa el Timer0. 
 
