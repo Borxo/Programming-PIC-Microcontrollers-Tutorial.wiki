@@ -9,7 +9,19 @@ Se va a realizar un circuito sencillo donde se utilizara el Timer0 como contador
 * Resistencia 330 Ohm (Resistencia típica para los leds).
 * Led verde. 
 ### Explicación del circuito 
-Se conectará el generador de señal externa al Pin RA4 y el led al Pin RC4 por medio de una resistencia de 330 Ohm. El led se conectará a la resistencia por medio de la patilla del ánodo y el cátodo se llevará a GND. 
+Se conectará el generador de señal externa con una frecuencia de 50hz al Pin RA4 y el led al Pin RC4 por medio de una resistencia de 330 Ohm. El led se conectará a la resistencia por medio de la patilla del ánodo y el cátodo se llevará a GND. 
+## Calculo 
+Para calcular el tiempo que tarda en desbordarse el Timer0 en modo contador, se utilizara la formula vista anteriormente. 
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Formula_Timer0_Contador_Mesa%20de%20trabajo%201.png)
+En este caso la frecuencia del reloj externo conectada al pin T0CKI, es de 50Hz que convertido en microsegundos son 20000us. El contador se iniciará en 250 y con un prescaler de 2. 
+
+Para calcular el Reloj de trabajo (TCY) se obtiene por la siguiente formula. 
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Formula_Timer0_Contador_Ejercicio1_3.png)
+Fosc es la frecuencia que se utiliza para que funcione el microcontrolador. En este caso se utiliza el oscilador interno a una frecuencia de 1Mhz, este se divide por 4 obteniendo así la frecuencia del reloj de trabajo y se multiplica por 2 obteniendo así el resultado para la formula principal.  
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Formula_Timer0_Contador_Ejercicio1_4.png)
+Con toda la información recogida se sustituyen los valores en la formula y el resultado de la formula es lo que tarda en desbordarse el Timer0 en microsegundos. 
+![](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Imagenes/Formula_Timer0_Contador_Ejercicio1_2.png)
+Si se pasa este valor a segundos se obtiene 0,25 Segundos, obteniendo así que el parpadeo del Led se realizara a la frecuencia de 4Hz. 
 ## Código 
 ~~~~C
 /*
