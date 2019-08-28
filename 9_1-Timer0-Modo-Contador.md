@@ -123,6 +123,6 @@ Cuando se desborda el Timer0, sale del bucle y pasa a la siguiente y ultima line
     RC2^=1;             //Conmutación del Pin RC2. 
 ~~~~
 ## Descargas
-Circuito Simulado: [Timer0](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Circuitos/Timer0_Contador.pdsprj)
+Circuito Simulado: [Timer0_Contador](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Circuitos/Timer0_Contador.pdsprj)
 
 Codigo: [Timer0_Contador.C](https://github.com/Borxo/Programming-PIC-Microcontrollers-Tutorial/blob/master/Codigos/Timer0_Contador.c)
