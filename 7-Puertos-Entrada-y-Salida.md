@@ -8,7 +8,7 @@ Como se puede observar en la ilustración anterior, un pin se compone de un circ
 Este registro permite al usuario el poder configurar al usuario si el pin que se va a utilizar es una entrada o una salida. La nomenclatura utilizada para cada puerto es TRISA, TRISB, TRISC…etc, cada bit de este registro corresponde a uno de los pines del puerto que se va a configurar, es decir, el bit TRISA0 corresponde al pin RA0. 
 ![](https://github.com/Borxo/Programming-PIC-Microcontrollers-MiniTutoriales/blob/master/Imagenes/Registro_TRISA.png)
 **TRISA<7:0>(Bit's de configuración del pin en entrada o salida)**
-* **1** -Pin configurado como Entrada.
+
 * **0** -Pin configurado como Salida.
 > Una regla nemotécnica para acordarse de cuando es salida o entrada es que el 1 es más parecido a una “i” de input y el 0 más parecido a una “o” de output. 
 #### Configuración de los pines como entradas o salidas en XC8
