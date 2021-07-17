@@ -67,7 +67,7 @@ void main (void)
     //Configuración Timer0//
     OPTION_REG=0b10111000;      // Reloj Externo,Flanco de Subida y
                                 // 2X prescaler. 
-    T0XCS=0;                    // Desactivado en el Modo contador.
+    T0XCS=0;                    // Activado T0CKl.
     
     //Oscilador//
     OSCCON=0b01011000;          //1Mhz.
