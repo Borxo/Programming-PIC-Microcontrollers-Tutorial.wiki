@@ -45,7 +45,10 @@ Los comentarios son una parte fundamental del programa, son aclaraciones e infor
     //Oscilador//
     OSCCON=0b01101000; //4Mhz
 ~~~~
-
+~~~~hmtl
+    //Oscilador//
+    OSCCON=0b01101000; //4Mhz
+~~~~
 
 
 
